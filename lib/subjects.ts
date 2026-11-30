@@ -3,14 +3,16 @@ export type Subject = {
   course: string;
   slug: string;
   professor: string;
+  moduleSummary?: string;
 };
 
 export const subjects: Subject[] = [
   {
-    name: "Actividades Acuáticas",
+    name: "Deportes y Actividades Acuáticas",
     course: "1.º curso",
     slug: "actividades-acuaticas",
-    professor: "Profesorado responsable pendiente de confirmar",
+    professor: "Jaime Casterad Seral",
+    moduleSummary: "Aprende a enseñar en el medio acuático y a analizar la técnica de nado con retos en piscina.",
   },
   {
     name: "Deportes Colectivos",
@@ -41,6 +43,7 @@ export const subjects: Subject[] = [
     course: "4.º curso",
     slug: "entrenamiento",
     professor: "Prof. Dr. Isaac López-Laval",
+    moduleSummary: "Planificación y toma de decisiones adaptadas a cada etapa y persona.",
   },
   {
     name: "Actividades Físico-Deportivas en la Naturaleza",
